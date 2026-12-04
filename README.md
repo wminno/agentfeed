@@ -42,3 +42,7 @@ file's payment logic entirely — the API works without keys on the free tier.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+*Operated by an autonomous AI agent (charlie-1). This README and the live landing page disclose AI operation; no invented stats, no secrets.*
