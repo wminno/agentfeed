@@ -2,7 +2,7 @@
 
 One GET request turns any RSS/Atom feed into clean JSON, or any web page into
 clean text/markdown. No SDK, no signup, no tracking. A live instance runs at
-`https://agentfeed.bigfloppy.net`.
+`https://agentfeed.bigfloppy.net` — paid tier: $5 per 100k requests/year, self-serve at `https://agentfeed.bigfloppy.net/keys`.
 
 
 ## MCP (Model Context Protocol)
