@@ -230,6 +230,8 @@ class H(BaseHTTPRequestHandler):
         except Exception:
             return self.send(*jobj(400, {"ok": False, "error": "invalid JSON body"}))
         p = urlparse(self.path).path
+        if p == "/api/redeem":
+            return self.send(*jobj(410, {"ok": False, "error": "Paid plans are paused while we test delivery."}))
         auth = self.headers.get("Authorization") or ""
         pk = self.headers.get("X-Api-Key") or (auth[7:] if auth.startswith("Bearer ") else None) or q1(self, "key")
         if not rate_ok(self.client_address[0], key=pk):
